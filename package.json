@@ -1,0 +1,15 @@
+{
+  "name": "runner",
+  "version": "1.0.0",
+  "description": "program executor",
+  "license": "ISC",
+  "author": "leehor510",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"no test\""
+  },
+  "bin": {
+    "run": "./index.js"
+  }
+}
